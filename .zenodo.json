@@ -1,0 +1,20 @@
+{
+  "title": "Complete Resolution of Problem 5.11 (arXiv:1804.03737v2): Compactly Supported Nijenhuis Operators with Prescribed Segre Characteristic",
+  "description": "Complete necessary and sufficient characterization solving Problem 5.11 (\\label{prob:compsupp}, Section 5.3 of arXiv:1804.03737v2): a C^infty Nijenhuis operator on R^n with compact support and constant prescribed Segre characteristic on a nonempty open domain U exists if and only if all eigenvalues are real. Includes an explicit iterated-torus construction for arbitrary real Segre characteristics (in particular single Jordan blocks of every size n >= 3), stereographic-compactification necessity proof, standalone LaTeX manuscript, pure Lean 4 v4.36.0 formalization (zero external imports), and pure-stdlib Python verifier.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "Nijenhuis operators",
+    "Segre characteristic",
+    "compact support",
+    "integrable systems",
+    "Lean 4",
+    "formal verification",
+    "ARXM-30141"
+  ]
+}
