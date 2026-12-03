@@ -1,6 +1,8 @@
 # Compactly Supported Nijenhuis Operators with Prescribed Segre Characteristic (`ARXM-30141`, Problem 5.11)
 
 [![Verify Lean 4](https://github.com/sntntHb/nijenhuis-compact-support-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/nijenhuis-compact-support-lean4/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24776971.svg)](https://doi.org/10.5281/zenodo.24776971)
+[![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24776969.svg)](https://doi.org/10.5281/zenodo.24776969)
 
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0-blue.svg)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
