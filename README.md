@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0-blue.svg)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![unsolved-science PR #4150](https://img.shields.io/badge/unsolved--science-PR%20%234150-purple.svg)](https://github.com/Okidoki9903/unsolved-science/pull/4150)
 
 This repository resolves **Problem 5.11 (`\label{prob:compsupp}`)** in Section 5.3 (*Nijenhuis operators: singular points and global properties*) of Bolsinov, Matveev, Miranda, and Tabachnikov, *Open Problems, Questions, and Challenges in Finite-Dimensional Integrable Systems* ([arXiv:1804.03737v2](https://arxiv.org/abs/1804.03737v2)):
 
